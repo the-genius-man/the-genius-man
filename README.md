@@ -4,10 +4,10 @@ IT and cybersecurity professional in Kigali, Rwanda. MS in Information Technolog
 
 I build secure systems, teach networking and run businesses.
 
-**Security:** SOC design, SIEM (ELK Stack, Wazuh), intrusion detection, incident response, information systems audit
-**Networks:** Cisco routing and switching, pfSense, VPNs, Active Directory
-**Cloud:** AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals
-**Management:** Co-Managing Director at Go Ahead RDC; co-founder of CRES and Zero Panne in Goma, DRC
+- **Security:** SOC design, SIEM (ELK Stack, Wazuh), intrusion detection, incident response, information systems audit
+- **Networks:** Cisco routing and switching, pfSense, VPNs, Active Directory
+- **Cloud:** AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals
+- **Management:** Co-Managing Director at Go Ahead RDC; co-founder of CRES and Zero Panne in Goma, DRC
 
 ## Selected work
 
