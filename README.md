@@ -1,10 +1,23 @@
-- 👋 Hi, I’m @the-genius-man
-- 👀 I’m interested in Flutter Development
-- 🌱 I’m currently learning Computer Vision
-- 💞️ I’m looking to collaborate on #FlutterProjects
-- 📫 Drop an email at geniosity@techyahead.com
+# Nick Azaria
 
-<!---
-the-genius-man/the-genius-man is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+IT and cybersecurity professional in Kigali, Rwanda. MS in Information Technology (Cybersecurity) from Carnegie Mellon University Africa, 2026, as a Mastercard Foundation Scholar.
+
+I build secure systems, teach networking and run businesses.
+
+**Security:** SOC design, SIEM (ELK Stack, Wazuh), intrusion detection, incident response, information systems audit
+**Networks:** Cisco routing and switching, pfSense, VPNs, Active Directory
+**Cloud:** AWS Certified Cloud Practitioner, Microsoft Azure Fundamentals
+**Management:** Co-Managing Director at Go Ahead RDC; co-founder of CRES and Zero Panne in Goma, DRC
+
+## Selected work
+
+- [kaggriculture-agent](https://github.com/the-genius-man/kaggriculture-agent): an agent for the Kaggle Kaggriculture farming simulation, tuned by Optuna and validated in a self-play league with strict promotion gates
+- [my-portfolio](https://github.com/the-genius-man/my-portfolio): the source of my portfolio site
+
+More projects, including a security operations lab, an incident investigation and an LLM-driven Packet Tracer validation workflow, are on the portfolio.
+
+## Links
+
+- Portfolio: https://the-genius-man.github.io/my-portfolio/
+- LinkedIn: https://linkedin.com/in/nick-azaria
+- Email: azaria.nick@outlook.fr
